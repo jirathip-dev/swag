@@ -43,10 +43,10 @@ the same command as CI.
 
 | Folder | What it holds | Came from |
 |---|---|---|
-| `packs/<name>/` | the built packs: `theme.json`, `sprites.svg`, `scene.svg`, `icon.png` | cooee `packs/themes/` (bush from cooee PR #687) |
-| `schemes/` | the 14 colour schemes, one JSON file each | blocks `theme/schemes/` at `3e95dbd` |
+| `packs/<name>/` | the built packs: `theme.json`, `sprites.svg`, `scene.svg`, `icon.png` | cooee packs/themes/ (bush from cooee PR #687) |
+| `schemes/` | the colour schemes, one JSON file each (`src/lib.rs` lists each) | blocks `theme/schemes/` at `3e95dbd` |
 | `legacy-board/<name>/` | the same themes in the older layout herdsman's board reads today, plus `terminal`; goes once drover's art moves (drover#1344) | herdsman `assets/themes/` |
-| `design/<name>/` | the source art and build scripts (`art.mjs`, `build.mjs`, the contrast and sprite gates) | herdsman `docs/design/`; bush from cooee `docs/design/bush/` |
+| `design/<name>/` | the source art and build scripts (`art.mjs`, `build.mjs`, the contrast and sprite gates) | herdsman `docs/design/`; bush from cooee docs/design/bush/ |
 
 ## Still to do
 
