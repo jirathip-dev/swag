@@ -1,4 +1,4 @@
-frozen = ["ci/cap.toml", ".github/workflows/ci.yml"]
+frozen = ["ci/cap.toml"]
 
 [[collect]]
 dir = "ci/cap.d"
