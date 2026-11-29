@@ -8,3 +8,6 @@ aarch64-apple-darwin = "7f8810a7e5c1b73d0168ce7af2c45fb402279e98e13d05d273eeae4f
 
 [off]
 "core/cap" = "drover has no line cap (#1812)"
+
+[docs]
+watch = [".gatekeeper/config.toml"]
