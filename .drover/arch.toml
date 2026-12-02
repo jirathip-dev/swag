@@ -15,10 +15,6 @@ glob = "*.md"
 [comments]
 policy = "strict"
 
-[docs]
-paths = ["docs/**/*.md", "README.md"]
-watch = [".gatekeeper/config.toml"]
-
 [[ban]]
 pattern = "blocks"
 paths = ["src/**"]
