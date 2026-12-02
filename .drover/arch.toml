@@ -1,4 +1,4 @@
-frozen = ["ci/cap.toml"]
+frozen = ["ci/cap.toml", "README.md"]
 
 [[collect]]
 dir = "ci/cap.d"
@@ -7,6 +7,10 @@ glob = "*.toml"
 [[collect]]
 dir = ".gatekeeper/gates"
 glob = "*.toml"
+
+[[collect]]
+dir = "docs"
+glob = "*.md"
 
 [comments]
 policy = "strict"
