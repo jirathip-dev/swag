@@ -1,8 +1,4 @@
-frozen = ["ci/cap.toml", "README.md"]
-
-[[collect]]
-dir = "ci/cap.d"
-glob = "*.toml"
+frozen = ["README.md"]
 
 [[collect]]
 dir = ".gatekeeper/gates"

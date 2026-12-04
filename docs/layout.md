@@ -11,5 +11,5 @@ Where each folder came from is in `SOURCE`.
 | `src/` | the crate |
 | `tests/` | the gate tests |
 | `fixtures/` | the gate tests' fixtures |
-| `ci/` | the line cap |
+| `ci/` | the ratchet folders: duplication (`ci/ratchet/duplication.d/`) and test ratio (`ci/tests/ratio.d/`) |
 | `docs/` | one page per area, plus the design and architecture records |

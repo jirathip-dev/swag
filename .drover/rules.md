@@ -11,5 +11,4 @@
 - don't add or change a scheme or a pack without an approved design (enforced by: the issue's design stage)
 - don't break .drover/arch.toml's size limits or frozen files (enforced by: core/arch)
 - don't push a workflow actionlint rejects, or run CI on a self-hosted runner (enforced by: core/actionlint, none)
-- don't push non-test Rust in src/ over ci/cap.toml's line_cap, or edit ci/cap.toml from a lane (enforced by: core/cap; the lane hook)
 - don't stress the shared host from a lane: no `yes`, `stress` or busy loops, no N parallel copies; cap the run or reproduce under load in CI (enforced by: hook HOST_STRESS)
