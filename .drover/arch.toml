@@ -1,4 +1,5 @@
 frozen = ["README.md"]
+shared = [".drover/arch.toml"]
 
 [[collect]]
 dir = ".gatekeeper/gates"
@@ -62,3 +63,7 @@ reason = "a data crate: the files are compiled in, never read at run time"
 paths = ["src/**/*.rs", "tests/**/*.rs"]
 max_file_lines = 300
 max_fn_lines = 60
+
+[[size]]
+paths = [".drover/arch.toml"]
+max_file_lines = 100
